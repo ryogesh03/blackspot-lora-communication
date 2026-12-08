@@ -6,7 +6,7 @@ B.Tech final-year project, Dept. of ECE, Andhra University College of Engineerin
 
 ![Transmitter hardware](docs/transmitter.jpg)
 
-https://ryogesh03.github.io/blackspot-lora-communication/simulator/blackspot-alert-system.html
+**[Try the live simulator](https://ryogesh03.github.io/blackspot-lora-communication/simulator/blackspot-alert-system.html)**
 
 ## Status
 
@@ -62,12 +62,12 @@ Do not commit real phone numbers, passwords or keys to this repository.
 What was actually tested on the hardware:
 
 - During the build, an SMS alert from the GSM module was received on an Android phone.
-- At the college exhibition, the transmitter and receiver were placed a few meters apart in a crowded hall. The serial monitor and LCD confirmed the sensor readings, LoRa packet delivery and the GSM command flow (see the report).
+- At the college exhibition, the transmitter and receiver were placed a few meters apart in a crowded hall. The serial monitor and LCD confirmed the sensor readings, LoRa packet delivery and the GSM command flow.
 - GPS does not get a fix indoors, so the location field shows `Location NA` until the unit is outdoors.
 - The HC-05 Bluetooth link worked in an earlier test, but the module later failed.
 - No buzzer or LED was wired on the receiver in the original kit.
 
-Range: the SX1278 is rated for 15+ km in line of sight (datasheet). A longer-range test (target about 8 km) was attempted but did not succeed because of a connectivity issue, so the maximum **verified** range is a few meters. [TODO: add a measured distance and RSSI after retesting outdoors.]
+Range: the SX1278 is rated for 15+ km in line of sight (datasheet). A longer-range test (target about 8 km) was attempted but did not succeed because of a connectivity issue, so the maximum **verified** range is a few meters. 
 
 ## Repository layout
 
@@ -81,8 +81,6 @@ docs/                         wiring diagram and hardware photo
 ## Simulator
 
 `simulator/blackspot-alert-system.html` is a browser demo of the alert flow with sliders for each sensor. Its thresholds are for demonstration and may differ from the firmware values above.
-
-Live demo (after enabling GitHub Pages on the `main` branch): https://ryogesh03.github.io/blackspot-lora-communication/simulator/blackspot-alert-system.html
 
 ## Known limitations and future work
 
@@ -101,7 +99,3 @@ Live demo (after enabling GitHub Pages on the `main` branch): https://ryogesh03.
 Guide: Dr. Praveen Babu Choppala, Dept. of ECE, Andhra University.
 
 My part: tested the complete hardware kit and wrote the project report.
-
-## Live demo
-
-Live simulator demo: https://ryogesh03.github.io/blackspot-lora-communication/simulator/blackspot-alert-system.html
