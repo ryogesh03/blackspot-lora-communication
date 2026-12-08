@@ -6,7 +6,7 @@ B.Tech final-year project, Dept. of ECE, Andhra University College of Engineerin
 
 ![Transmitter hardware](docs/transmitter.jpg)
 
-[TODO: add a 1-2 minute demo video link here]
+https://ryogesh03.github.io/blackspot-lora-communication/simulator/blackspot-alert-system.html
 
 ## Status
 
@@ -102,6 +102,6 @@ Guide: Dr. Praveen Babu Choppala, Dept. of ECE, Andhra University.
 
 My part: tested the complete hardware kit and wrote the project report.
 
-## Full report
+## Live demo
 
-[TODO: link to the PDF report if you want it public]
+Live simulator demo: https://ryogesh03.github.io/blackspot-lora-communication/simulator/blackspot-alert-system.html
